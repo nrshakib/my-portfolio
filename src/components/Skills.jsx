@@ -4,21 +4,26 @@ import { Tabs, Tab, Box } from "@mui/material";
 import { motion, AnimatePresence } from "framer-motion";
 
 const skillsData = {
-  "Frontend Development": [
+  "Frontend Development (UI & Styling)": [
     "React.js",
     "Next.js",
     "JavaScript (ES6+)",
     "TypeScript",
     "NodeJs",
-    "HTML5",
-    "CSS3",
-  ],
-  "UI & Styling": [
+    "HTML5 & CSS3",
     "Tailwind CSS",
     "Bootstrap 5",
     "Material UI",
     "Ant Design",
     "Responsive Web Design",
+  ],
+  "API Development": [
+    "Django",
+    "Django Rest Framework",
+    "Django ORM",
+    "JWT Authentication",
+    "SQL",
+    "PostgreSQL",
   ],
   "State & Data Handling": ["RTK Query", "Axios", "REST APIs", "Context API"],
   "Programming Language": ["JavaScript", "Python"],
@@ -30,6 +35,7 @@ const toolsData = [
   "Version Control (Git)",
   "MongoDB Compass",
   "Figma",
+  "pg4admin",
 ];
 
 export default function Skills() {

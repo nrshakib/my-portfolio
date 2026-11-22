@@ -37,6 +37,12 @@ const Services = () => {
                 API Integration using RTK Query
               </p>
             </li>
+            <li className="flex gap-4 items-start">
+              <GiCheckMark className="text-blue-500 mt-1" />
+              <p className="text-sm sm:text-base text-gray-300">
+                API Development using Django Rest Framework
+              </p>
+            </li>
           </ul>
         </article>
 
