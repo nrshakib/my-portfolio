@@ -84,6 +84,10 @@ const About = () => {
     "API Integration",
     "State Management",
     "Performance Optimization",
+    "API Development",
+    "Django & Django Rest Frameword",
+    "Django ORM",
+    "SQL & PostgreSQL",
   ];
 
   const cards = [
@@ -227,7 +231,7 @@ const About = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="max-w-4xl mx-auto text-left lg:text-center lg:text-justify"
+          className="max-w-4xl mx-auto text-left lg:text-justify"
         >
           <p className="text-sm sm:text-base md:text-lg text-gray-300 leading-relaxed">
             I'm a{" "}
@@ -236,9 +240,9 @@ const About = () => {
               transition={{ type: "spring", stiffness: 400, damping: 10 }}
               className="font-semibold text-transparent bg-clip-text bg-blue-300 text-lg sm:text-xl lg:text-2xl"
             >
-              Front End Developer
+              Front End focused full-stack web developer
             </motion.span>{" "}
-            with hands-on experience building modern user interfaces using{" "}
+             with hands-on experience building modern user interfaces using{" "}
             <span className="text-emerald-500 font-semibold text-lg sm:text-xl lg:text-2xl">
               JavaScript, ReactJS, NextJS, TailwindCSS, Material UI, Ant Design,
               RTK Query, and API Integration
